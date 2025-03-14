@@ -1,4 +1,3 @@
-### 📋 **Clipboard Monitor**
 
 **Clipboard Monitor** es una aplicación escrita en **Rust** que permite **monitorear y almacenar el historial del portapapeles** en segundo plano, funcionando tanto con **interfaz gráfica** como en **modo daemon**.
 
